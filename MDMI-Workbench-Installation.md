@@ -1,4 +1,3 @@
-# MDMI Workbench Installation
 Transformation maps are created using the MDMI Workbench which is implemented as an Eclipse plugin.
 
 ## Eclipse Installation
