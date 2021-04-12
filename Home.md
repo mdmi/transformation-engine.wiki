@@ -1,1 +1,1 @@
-[[MDMI Workbench Installation|workbench]]
+[[MDMI Workbench Installation|MDMI-Workbench-Installation]]
