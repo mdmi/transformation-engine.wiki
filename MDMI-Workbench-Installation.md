@@ -1,4 +1,4 @@
-Transformation maps are created using the MDMI Workbench which is implemented as an Eclipse plugin.
+Transformation maps are created using the MDMI Workbench which is implemented as an Eclipse plugin. Note that if you already have Eclipse installed, this will create another side by side and not impede either installation.
 
 ## Eclipse Installation
 You can find the Eclipse IDE here [[https://www.eclipse.org/downloads/|https://www.eclipse.org/downloads/]].
