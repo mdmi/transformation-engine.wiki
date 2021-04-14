@@ -13,7 +13,6 @@ From that menu, select **ADVANCED MODE…**
 On the next window click the green plus sign.
 
 ![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/InstallProduct.png)
-
 In the ensuing **Add User Products** popup click the **Browse File System** button to select the MDMI setup file. Click **Next** on the next three dialogs taking the default options. Finally, click **Finish** to initiate the installation process.
 When Eclipse starts select a workspace for it, keeping the default if you like.
 
@@ -27,6 +26,12 @@ Click **Add** on the Available Software Popup.
 In the Add dialog enter the URI `https://download.eclipse.org/egit/updates/`. Use any name in that entry.
 
 In the next dialog click **Select All** to include all Git options and click **Next** and **Next** again keeping all defaults. Click **Finish** accepting all license terms, if offered, to start the installation.
+
+### Supplemental MDMI Files
+Download the following two zip files and extract them to the Eclipse `dopins` directory. This will be located within the installation directory under the `MDMIWorkbench` subdirectory.
+
+[dropins1.zip](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/dropins1.zip)  
+[dropins2.zip](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/dropins2.zip)
 
 ## Eclipse IDE Setup
 ### MDMI SEER
