@@ -4,15 +4,15 @@ Transformation maps are created using the MDMI Workbench which is implemented as
 You can find the Eclipse IDE here [[https://www.eclipse.org/downloads/|https://www.eclipse.org/downloads/]].
 Download and unzip the Workbench’s setup file [[(here)|https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/MDMIV202102.zip]] then run the installer. Click the hamburger menu of the installer.  
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/hamburgerMenu.png)
+![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/hamburgerMenu.png)
 
 From that menu, select **ADVANCED MODE…**
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/advMode.png)
+![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/advMode.png)
 
 On the next window click the green plus sign.
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/InstallProduct.png)
+![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/InstallProduct.png)
 
 In the ensuing **Add User Products** popup click the **Browse File System** button to select the MDMI setup file. Click **Next** on the next three dialogs taking the default options. Finally, click **Finish** to initiate the installation process.
 When Eclipse starts select a workspace for it, keeping the default if you like.
@@ -22,7 +22,7 @@ Next, install the Git plug-in by clicking **Help** in the main menu. From there 
 
 Click **Add** on the Available Software Popup.
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/availableSoftware.png)
+![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/availableSoftware.png)
 
 In the Add dialog enter the URI `https://download.eclipse.org/egit/updates/`. Use any name in that entry.
 
