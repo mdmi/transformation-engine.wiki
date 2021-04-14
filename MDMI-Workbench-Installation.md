@@ -30,6 +30,8 @@ In the next dialog click **Select All** to include all Git options and click **N
 ### Supplemental MDMI Files
 Download the following two zip files and extract them to the Eclipse `dopins` directory. This will be located within the installation directory under the `MDMIWorkbench` subdirectory.
 
+<a href="files/dropins1.zip" download="dropins1.zip">TEST</a>
+
 [dropins1.zip](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/dropins1.zip)  
 [dropins2.zip](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/dropins2.zip)
 
