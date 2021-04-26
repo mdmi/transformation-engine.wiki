@@ -53,3 +53,7 @@ If the Project Explorer pane is not visible click **Window** from the main menu.
 
 ### MDMI Editor
 To edit an MDMI map, expand the maps branch of the project tree in the Project Explorer. Right-click one of the maps listed, select **Open With…** and from there select **MDMI Model Editor**. Open the **Properties** tab in the accompanying pane to get access to the full range of map attributes.
+
+## Maps and Source Code
+This wiki article shows how to add this repository to Eclipse
+[Access to Maps and Open Source Code](https://github.com/MDMI/MDMI-Transformation-Engine/wiki/MDMI-Maps-and-Open-Source).
