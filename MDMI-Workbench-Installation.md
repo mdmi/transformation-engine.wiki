@@ -2,7 +2,10 @@ Transformation maps are created using the MDMI Workbench which is implemented as
 
 ## Eclipse Installation
 You can find the Eclipse IDE here [[https://www.eclipse.org/downloads/|https://www.eclipse.org/downloads/]].
-Get the Workbench’s setup file [[(here)|https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/MDMIV202102.setup]] and create a local copy for the Eclipse installer. Then run the installer and click the hamburger menu at the top right of the window.  
+
+* Get the Workbench’s setup file [[(here)|https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/MDMIV202102.setup]] and create a local copy for the Eclipse installer. 
+
+* Run the installer and click the hamburger menu at the top right of the window.  
 
 ![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/hamburgerMenu.png)
 
@@ -13,7 +16,12 @@ From that menu, select **ADVANCED MODE…**
 On the next window click the green plus sign.
 
 ![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/InstallProduct.png)
-In the ensuing **Add User Products** popup click the **Browse File System** button to select the MDMI setup file. Click **Next** on the next three dialogs taking the default options. Finally, click **Finish** to initiate the installation process.
+* In the ensuing **Add User Products** popup click the **Browse File System** button to select the MDMI setup file. 
+
+* Click **Next** on the next three dialogs taking the default options. 
+
+* Finally, click **Finish** to initiate the installation process.
+
 When Eclipse starts select a workspace for it, keeping the default if you like.
 
 ## Git Plug-in
