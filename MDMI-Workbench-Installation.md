@@ -25,7 +25,7 @@ On the next window click the green plus sign.
 When Eclipse starts select a workspace for it, keeping the default if you like.
 
 ## Git Plug-in
-Next, install the Git plug-in by clicking **Help** in the main menu. From there select **Install New Software**.
+Next, install the Git plug-in by clicking **Help** in the main menu. From there select **Install New Software...**.
 
 Click **Add** on the Available Software Popup.
 
