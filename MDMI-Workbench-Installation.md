@@ -49,6 +49,8 @@ From **Window** in the main menu select **Preferences**. Select **MDMI** from th
 Click **Apply and Close**.
 
 ### Git Repository
+If the Git Repositories pane is not visible click **Window** from the main menu and succeedingly select **Perspective**, **Open**, **Perspective**, **Other...**, then **Git**
+
 In the Git Repositories pane click the **Clone a Git Repository** hyperlink. In the URI field of the ensuing dialog enter:  
 `https://github.com/MDMIModels/V2Models`
 
@@ -57,7 +59,9 @@ Click **Next** in the two windows that follow keeping the default settings, then
 In the Git Repositories pane, expand project tree and select **Working Tree** at the bottom. Right-click the selection and choose **Import Projects** from the context menu then click **Finish**.
 
 ### Project Explorer
-If the Project Explorer pane is not visible click **Window** from the main menu. Select **Show View** then **Other**. Expand the **General** choice from the tree list and from there select **Project Explorer**.
+To access the Project Explorer click **Window** in the main menu then select **Perspective**, **Open**, **Perspective**, **Other...**, then either **Java** or **MDMI**
+
+Then click **Window** from the main menu. Select **Show View** then **Other**. Expand the **General** choice at the top of the tree list and from there select **Project Explorer**.
 
 ### MDMI Editor
 To edit an MDMI map, expand the maps branch of the project tree in the Project Explorer. Right-click one of the maps listed, select **Open With…** and from there select **MDMI Model Editor**. Open the **Properties** tab in the accompanying pane to get access to the full range of map attributes.
