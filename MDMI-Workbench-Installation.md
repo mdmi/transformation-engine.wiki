@@ -36,7 +36,7 @@ In the Add dialog enter the URI `https://download.eclipse.org/egit/updates/`. Us
 In the next dialog click **Select All** to include all Git options and click **Next** and **Next** again keeping all defaults. Click **Finish** accepting all license terms, if offered, to start the installation.
 
 ### Supplemental MDMI Files
-Download the following two zip files and extract them to the Eclipse `dopins` directory. This will be located within the installation directory under the `MDMIWorkbench` subdirectory.
+Download the following two zip files and extract them to the Eclipse `dropins` directory. This will be located within the installation directory under the `MDMIWorkbench` subdirectory.
 
 [dropins1.zip](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/dropins1.zip)  
 [dropins2.zip](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/dropins2.zip)
