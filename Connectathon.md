@@ -1,4 +1,4 @@
-## Connectathon Test Messages ##
+## Connectathon Testing ##
 
 ### cdsSample2.xml ###
 A CCDA 2.1 ccd document. [Click here to download.](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/cdaSample2.zip) Unzip the file for use.
