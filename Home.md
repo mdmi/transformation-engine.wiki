@@ -1,4 +1,4 @@
-[[Connectathon Participant Instructions|Connectathon]]
+[[Connectathon Participant Instructions|Connectathon-Testing]]
 
 [[Access to Maps and Open Source Code|MDMI-Maps-and-Open-Source]]
 
