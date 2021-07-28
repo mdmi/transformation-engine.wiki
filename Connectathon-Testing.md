@@ -13,6 +13,8 @@ This message was created from a ccd to fhir transformation. Use this test messag
 ## Connectathon Swagger ##
 A dedicated Swagger implementation has been set up for Connectathon participants. Instructions for its use is the same as the general demonstration site and can be found [here](https://github.com/MDMI/MDMI-Transformation-Engine/wiki/MDMI-Message-Transformations-Using-Swagger).
 
-Please remember, the source message and source MDMI map must be aligned and the source message should be valid. The URL for this Swagger implementation is
-connectathon sandbox: http://ec2-13-58-44-77.us-east-2.compute.amazonaws.com:8080/swagger-ui.html
+**Note:** The Swagger URL in the instructions refers to the general demonstration implementation, NOT the setup for Connectathon. Use the URL below.
+
+Please remember, the source message and source MDMI map must be aligned and the source message should be valid. The URL for this Swagger implementation is: http://ec2-13-58-44-77.us-east-2.compute.amazonaws.com:8080/swagger-ui.html
+
 
