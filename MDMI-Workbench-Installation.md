@@ -3,19 +3,19 @@ Transformation maps are created using the MDMI Workbench which is implemented as
 ## Eclipse Installation
 You can find the Eclipse IDE here [[https://www.eclipse.org/downloads/|https://www.eclipse.org/downloads/]].
 
-* Get the Workbench’s setup file [[(here)|https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/MDMIV202102.setup]] and create a local copy for the Eclipse installer. 
+* Get the Workbench’s setup file [[(here)|https://github.com/MDMI/Getting-Started/blob/main/files/MDMIV202102.setup]] and create a local copy for the Eclipse installer. 
 
 * Run the installer and click the hamburger menu at the top right of the window.  
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/hamburgerMenu.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/hamburgerMenu.png)
 
 From that menu, select **ADVANCED MODE…**
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/advMode.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/advMode.png)
 
 On the next window click the green plus sign.
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/InstallProduct.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/InstallProduct.png)
 * In the ensuing **Add User Products** popup click the **Browse File System** button to select the MDMI setup file. 
 
 * Click **Next** on the next three dialogs taking the default options. 
@@ -29,7 +29,7 @@ Next, install the Git plug-in by clicking **Help** in the main menu. From there 
 
 Click **Add** on the Available Software Popup.
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/availableSoftware.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/availableSoftware.png)
 
 In the Add dialog enter the URI `https://download.eclipse.org/egit/updates/`. Use any name in that entry.
 
@@ -38,8 +38,8 @@ In the next dialog click **Select All** to include all Git options and click **N
 ### Supplemental MDMI Files
 Download the following two zip files and extract them to the Eclipse `dropins` directory. This will be located within the installation directory under the `MDMIWorkbench` subdirectory.
 
-[dropins1.zip](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/dropins1.zip)  
-[dropins2.zip](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/dropins2.zip)
+[dropins1.zip](https://github.com/MDMI/Getting-Started/blob/main/files/dropins1.zip)  
+[dropins2.zip](https://github.com/MDMI/Getting-Started/blob/main/files/dropins2.zip)
 
 ## Eclipse IDE Setup
 ### MDMI SEER
@@ -68,4 +68,4 @@ To edit an MDMI map, expand the maps branch of the project tree in the Project E
 
 ## Maps and Source Code
 This wiki article shows how to add this repository to Eclipse
-[Access to Maps and Open Source Code](https://github.com/MDMI/MDMI-Transformation-Engine/wiki/MDMI-Maps-and-Open-Source).
+[Access to Maps and Open Source Code](https://github.com/MDMI/Getting-Started/wiki/MDMI-Maps-and-Open-Source).
