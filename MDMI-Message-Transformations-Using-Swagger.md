@@ -3,18 +3,18 @@ http://ec2-3-16-40-203.us-east-2.compute.amazonaws.com:8080/swagger-ui/index.htm
 
 Start by opening the GET /mdmi/transformation section at the top of the page. Click **Try it out**, then **Execute**.
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/swagger1.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger1.png)
 
 The **Try it out** button becomes **Cancel** and the results of the execution are displayed. Note the **Server response** block. It contains the names of transformation maps that are active in this implementation.
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/swagger2.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger2.png)
 
 Specifically, the “name” elements in the JSON string represent message types. Select the one that represents your message type and the one to which you want your message transformed.
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/swagger3.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger3.png)
 
 Activate the **POST /mdmi/transformation** section by clicking the **Try it out** button. Enter the message type names in the **source** and **target** entry fields.
 
-![](https://github.com/MDMI/MDMI-Transformation-Engine/blob/main/files/images/swagger4.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger4.png)
 
 In the **message** block click the **Browse** button to upload your source message. Then click **Execute**. The transformed message is displayed in the **Responses** block.
