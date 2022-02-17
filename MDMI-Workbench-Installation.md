@@ -44,7 +44,7 @@ Download the following two zip files and extract them to the Eclipse `dropins` d
 ## Eclipse IDE Setup
 ### MDMI SEER
 From **Window** in the main menu select **Preferences**. Select **MDMI** from the left pane in the ensuing popup. In the right pane, under **SEER URL** enter:
-`http://ec2-34-230-37-179.compute-1.amazonaws.com:8080/org.mdmi.ri.service` 
+`http://seer.mdixinc.net:8080/org.mdmi.ri.service` 
 
 Click **Apply and Close**.
 
