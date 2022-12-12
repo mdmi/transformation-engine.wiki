@@ -1,5 +1,13 @@
 Transformation maps are created using the MDMI Workbench which is implemented as an Eclipse plugin. Note that if you already have Eclipse installed, this will create another side by side and not impede either installation.
 
+## Java Version
+Before installing Eclipse, verify that your version of Java is 11 or later. From the command line type `java -version` which will return something like this.  
+
+`java version "11.0.6" 2020-01-14 LTS`  
+`Java(TM) SE Runtime Environment 18.9 (build 11.0.6+8-LTS)`  
+`Java HotSpot(TM) 64-Bit Server VM 18.9 (build 11.0.6+8-LTS, mixed mode)`  
+
+
 ## Eclipse Installation
 You can find the Eclipse IDE here [[https://www.eclipse.org/downloads/|https://www.eclipse.org/downloads/]].
 
