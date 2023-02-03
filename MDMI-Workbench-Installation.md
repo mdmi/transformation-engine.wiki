@@ -11,7 +11,7 @@ Before installing Eclipse, verify that your version of Java is 11 or later. From
 ## Eclipse Installation
 You can find the Eclipse IDE here [[https://www.eclipse.org/downloads/|https://www.eclipse.org/downloads/]].
 
-* Get the Workbench’s setup file [[(here)|https://github.com/MDMI/Getting-Started/blob/main/files/MDMIV202102.setup]] and create a local copy for the Eclipse installer. 
+* Get the Workbench’s setup file and create a local copy for the Eclipse installer. **[[(Download here &#8595;)|https://github.com/MDMI/Getting-Started/blob/main/files/MDMIV202102.setup]]** 
 
 * Run the installer and click the hamburger menu at the top right of the window.  
 
@@ -46,8 +46,8 @@ In the next dialog click **Select All** to include all Git options and click **N
 ### Supplemental MDMI Files
 Download the following two zip files and extract them to the Eclipse `dropins` directory. This will be located within the installation directory under the `MDMIWorkbench` subdirectory.
 
-[dropins1.zip](https://github.com/MDMI/Getting-Started/blob/main/files/dropins1.zip)  
-[dropins2.zip](https://github.com/MDMI/Getting-Started/blob/main/files/dropins2.zip)
+**[dropins1.zip &#8595;](https://github.com/MDMI/Getting-Started/blob/main/files/dropins1.zip)**  
+**[dropins2.zip &#8595;](https://github.com/MDMI/Getting-Started/blob/main/files/dropins2.zip)**
 
 ## Eclipse IDE Setup
 ### MDMI SEER
