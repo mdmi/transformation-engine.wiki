@@ -15,6 +15,6 @@ Specifically, the “name” elements in the JSON string represent message types
 
 Activate the **POST /mdmi/transformation** section by clicking the **Try it out** button. Enter the message type names in the **source** and **target** entry fields.
 
-![](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger4.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/Swagger5.png)
 
 In the **message** block click the **Browse** button to upload your source message. Then click **Execute**. The transformed message is displayed in the **Responses** block.
