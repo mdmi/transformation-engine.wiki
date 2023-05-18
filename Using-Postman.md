@@ -13,7 +13,7 @@ After installing Postman, download and expand the zip file as described above. F
 #### Running Postman ####
 The POST requests are used for message transformation. For example, to transform a CDA message, click on **GET CDAtoFHIR** from the left pane. 
 
-![](/files/images/Postman2.png)
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/Postman2.png)
 
 In the right pane, click on **Body** as shown.
 
