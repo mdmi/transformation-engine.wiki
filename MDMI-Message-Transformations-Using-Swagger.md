@@ -1,6 +1,6 @@
 In your web browser, go to the MDMI demonstration Swagger page.  
 Click here: 
-[![Swagger UI](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger48.png)](https://ec2-18-117-181-57.us-east-2.compute.amazonaws.com:8080/swagger-ui/index.html?url=/v3/api-docs&validatorUrl=#/mdmi-engine/transformation)
+[![Swagger UI](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger32.png)](https://ec2-18-117-181-57.us-east-2.compute.amazonaws.com:8080/swagger-ui/index.html?url=/v3/api-docs&validatorUrl=#/mdmi-engine/transformation)
 
 Start by opening the GET /mdmi/transformation section at the top of the page. Click **Try it out**, then **Execute**.
 
