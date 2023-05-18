@@ -1,5 +1,7 @@
 ### API Test (Postman) ###
-A set of API requests is provided for ease of use. Download this zip file, [MDMI_Demo.zip,](https://github.com/MDMI/Getting-Started/blob/main/files/MDMI_Demo.zip) and expand it. The resultant file is *MDMI_Demo.json*.
+Postman is a popular tool for API development. It is a standalone application available at https://www.postman.com/
+
+A set of Postman API requests is provided for ease of use. Download this zip file, [MDMI_Demo.zip,](https://github.com/MDMI/Getting-Started/blob/main/files/MDMI_Demo.zip) and expand it. The resultant file is *MDMI_Demo.json*.
 
 #### Using the Prepackaged Requests ####
 After installing Postman, download and expand the zip file as described above. From within Postman, click the **Import** button at the top of the left pane and select this file. It will create a "collection" named **MDIX Demonstration**. This provides six requests:
