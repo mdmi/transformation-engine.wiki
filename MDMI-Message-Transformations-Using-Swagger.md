@@ -1,4 +1,4 @@
-In your web browser, go to the MDMI Swagger page.  
+In your web browser, go to the MDMI demonstration Swagger page.  
 Click here: 
 [![Swagger UI](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger48.png)](https://ec2-18-117-181-57.us-east-2.compute.amazonaws.com:8080/swagger-ui/index.html?url=/v3/api-docs&validatorUrl=#/mdmi-engine/transformation)
 
