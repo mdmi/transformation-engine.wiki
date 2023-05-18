@@ -19,7 +19,7 @@ The POST requests are used for message transformation. For example, to transform
 
 In the right pane, click on **Body** as shown.
 
-![CDAtoFHIR](/files/images/Postman1.png)
+![CDAtoFHIR](https://github.com/MDMI/Getting-Started/blob/main/files/images/Postman1.png)
 
 From there click the **Select Files** button and enter your message file.
 
