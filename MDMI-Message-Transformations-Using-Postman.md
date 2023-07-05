@@ -13,7 +13,7 @@ After installing Postman, download and expand the zip file as described above. F
 - POST SBHAtoCDA  
 
 #### Running Postman ####
-The POST requests are used for message transformation. For example, to transform a CDA message, click on **GET CDAtoFHIR** from the left pane. 
+The POST requests are used for message transformation. For example, to transform a CDA message, click on **POST CDAtoFHIR** from the left pane. 
 
 ![](https://github.com/MDMI/Getting-Started/blob/main/files/images/Postman2.png)
 
