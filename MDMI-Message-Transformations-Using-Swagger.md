@@ -10,7 +10,7 @@ The **Try it out** button becomes **Cancel** and the results of the execution ar
 
 ![](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger2.png)
 
-Specifically, the “name” elements in the JSON string represent message types. Select the one that represents your message type and the one to which you want your message transformed.
+Specifically, the “name” elements in the JSON string represent message types. Select the one that represents your message map type and the one to which you want your message transformed.
 
 ![](https://github.com/MDMI/Getting-Started/blob/main/files/images/swagger3.png)
 
