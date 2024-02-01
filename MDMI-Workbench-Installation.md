@@ -3,9 +3,9 @@ Transformation maps are created using the MDMI Workbench which is implemented as
 ## Java Version
 Before installing Eclipse, verify that your version of Java is 11 or later. From the command line type `java -version` which will return something like this.  
 
-`java version "11.0.6" 2020-01-14 LTS`  
-`Java(TM) SE Runtime Environment 18.9 (build 11.0.6+8-LTS)`  
-`Java HotSpot(TM) 64-Bit Server VM 18.9 (build 11.0.6+8-LTS, mixed mode)`  
+`java version "17.0.8" 2023-07-18 LTS`  
+`Java(TM) SE Runtime Environment (build 17.0.8+9-LTS-211)`  
+`Java HotSpot(TM) 64-Bit Server VM (build 17.0.8+9-LTS-211, mixed mode, sharing)`  
 
 
 ## Eclipse Installation
@@ -19,10 +19,8 @@ You can find the Eclipse IDE here [[https://www.eclipse.org/downloads/|https://w
 
 From that menu, select **ADVANCED MODE…**
 
-![](https://github.com/MDMI/Getting-Started/blob/main/files/images/advMode.png)
-
-On the next window click the green plus sign.
-
+![](https://github.com/MDMI/Getting-Started/blob/main/files/images/advMode.png)  
+On the next window click the green plus sign.  
 ![](https://github.com/MDMI/Getting-Started/blob/main/files/images/InstallProduct.png)
 * In the ensuing **Add User Products** popup click the **Browse File System** button to select the MDMI setup file. 
 
@@ -32,7 +30,7 @@ On the next window click the green plus sign.
 
 When Eclipse starts select a workspace for it, keeping the default if you like.
 
-## Git Plug-in
+<!-- ## Git Plug-in
 Next, install the Git plug-in by clicking **Help** in the main menu. From there select **Install New Software...**.
 
 Click **Add** on the Available Software Popup.
@@ -48,14 +46,14 @@ Download the following two zip files and extract them to the Eclipse `dropins` d
 
 **[dropins1.zip &#8595;](https://github.com/MDMI/Getting-Started/blob/main/files/dropins1.zip)**  
 **[dropins2.zip &#8595;](https://github.com/MDMI/Getting-Started/blob/main/files/dropins2.zip)**
-
+-->
 ## Eclipse IDE Setup
-### MDMI SEER
+<!-- ### MDMI SEER
 From **Window** in the main menu select **Preferences**. Select **MDMI** from the left pane in the ensuing popup. In the right pane, under **SEER URL** enter:
 `http://seer.mdixinc.net:8080/org.mdmi.ri.service` 
 
 Click **Apply and Close**.
-
+-->
 ### Git Repository
 If the Git Repositories pane is not visible click **Window** from the main menu and succeedingly select **Perspective**, **Open**, **Perspective**, **Other...**, then **Git**
 
