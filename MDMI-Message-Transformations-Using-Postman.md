@@ -17,7 +17,8 @@ The POST requests are used for message transformation. For example, to transform
 
 ![](https://github.com/MDMI/Getting-Started/blob/main/files/images/Postman2.png)
 
-In the right pane, click on **Body** as shown.
+In the right pane, click on **Body** as shown. In this example, `{(test-url)}` is a Postman variable set to http://localhost:8282/mdmi/transformation.
+
 
 ![CDAtoFHIR](https://github.com/MDMI/Getting-Started/blob/main/files/images/Postman1.png)
 
